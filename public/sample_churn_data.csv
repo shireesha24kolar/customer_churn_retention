@@ -1,0 +1,451 @@
+customer_id,signup_date,cancel_date,churned,plan_type,plan_tier,monthly_revenue,tenure_months,age_group,gender,region,customer_segment,cancellation_reason,support_tickets,nps_score,payment_method
+CUST-1001,2025-06-02,2025-12-29,1,Monthly,Basic,19,7,18-24,Male,North America,Individual,Budget cuts,6,3,PayPal
+CUST-1002,2025-10-30,,0,Yearly,Enterprise,169.15,5,35-44,Female,North America,Mid-Market,,1,7,Apple Pay
+CUST-1003,2025-07-02,,0,Monthly,Basic,19,18,18-24,Male,Europe,Mid-Market,,2,7,PayPal
+CUST-1004,2025-03-07,,0,Monthly,Basic,19,4,35-44,Male,Latin America,SMB,,2,8,Bank Transfer
+CUST-1005,2025-10-28,,0,Monthly,Basic,19,5,25-34,Female,North America,Individual,,2,8,Credit Card
+CUST-1006,2025-05-28,,0,Yearly,Pro,41.65,8,18-24,Non-Binary,North America,Individual,,0,8,Credit Card
+CUST-1007,2025-08-25,,0,Monthly,Basic,19,18,35-44,Male,Europe,Individual,,2,10,Credit Card
+CUST-1008,2025-09-11,,0,Yearly,Basic,16.15,2,18-24,Male,Europe,Individual,,0,10,Apple Pay
+CUST-1009,2025-11-07,2026-04-06,1,Yearly,Enterprise,169.15,5,18-24,Female,North America,Mid-Market,Poor customer support,2,3,Credit Card
+CUST-1010,2025-07-07,,0,Monthly,Pro,49,6,25-34,Female,North America,SMB,,1,8,Apple Pay
+CUST-1011,2025-03-28,,0,Yearly,Basic,16.15,12,55+,Male,Europe,Individual,,2,10,PayPal
+CUST-1012,2025-06-06,,0,Monthly,Basic,19,21,25-34,Male,Europe,Mid-Market,,0,8,Credit Card
+CUST-1013,2025-01-12,,0,Yearly,Pro,41.65,16,35-44,Female,North America,SMB,,2,9,PayPal
+CUST-1014,2025-07-29,,0,Monthly,Enterprise,199,16,55+,Male,Asia Pacific,Enterprise,,0,10,Credit Card
+CUST-1015,2025-01-24,2025-02-23,1,Monthly,Basic,19,1,35-44,Male,North America,Individual,Price too high,2,4,Credit Card
+CUST-1016,2025-11-08,,0,Yearly,Enterprise,169.15,13,35-44,Male,North America,Enterprise,,1,9,PayPal
+CUST-1017,2025-09-22,,0,Monthly,Basic,19,18,18-24,Female,North America,Individual,,0,9,Credit Card
+CUST-1018,2025-09-30,,0,Yearly,Basic,16.15,17,35-44,Male,Asia Pacific,Individual,,2,6,PayPal
+CUST-1019,2025-03-19,,0,Monthly,Pro,49,21,35-44,Female,North America,SMB,,2,9,Credit Card
+CUST-1020,2025-11-26,,0,Monthly,Pro,49,4,35-44,Male,North America,SMB,,0,9,Bank Transfer
+CUST-1021,2025-07-15,,0,Yearly,Pro,41.65,17,45-54,Female,Europe,Mid-Market,,2,8,Bank Transfer
+CUST-1022,2025-02-17,,0,Monthly,Basic,19,15,25-34,Male,North America,Individual,,0,7,Credit Card
+CUST-1023,2025-10-13,2026-02-10,1,Monthly,Basic,19,4,55+,Female,North America,Mid-Market,Poor customer support,3,5,Credit Card
+CUST-1024,2025-04-15,,0,Yearly,Basic,16.15,20,55+,Male,North America,Individual,,2,8,Credit Card
+CUST-1025,2025-09-08,,0,Yearly,Basic,16.15,7,25-34,Male,North America,Mid-Market,,2,9,Credit Card
+CUST-1026,2025-11-30,,0,Monthly,Pro,49,10,18-24,Female,Asia Pacific,Mid-Market,,1,9,Credit Card
+CUST-1027,2025-10-26,,0,Monthly,Basic,19,7,25-34,Male,Latin America,Individual,,2,10,PayPal
+CUST-1028,2025-01-31,2025-11-27,1,Yearly,Pro,41.65,10,55+,Female,North America,SMB,Low product usage,4,5,Credit Card
+CUST-1029,2025-03-16,2025-04-15,1,Yearly,Basic,16.15,1,18-24,Female,North America,Mid-Market,Switched to competitor,3,3,Credit Card
+CUST-1030,2025-02-23,,0,Monthly,Pro,49,6,25-34,Male,Asia Pacific,Mid-Market,,1,7,Apple Pay
+CUST-1031,2025-05-14,,0,Yearly,Basic,16.15,13,45-54,Non-Binary,Europe,Individual,,0,8,Credit Card
+CUST-1032,2025-07-09,,0,Yearly,Enterprise,169.15,5,25-34,Female,Europe,Enterprise,,2,8,Credit Card
+CUST-1033,2025-02-20,2026-01-16,1,Yearly,Basic,16.15,11,45-54,Male,North America,Mid-Market,Price too high,5,3,PayPal
+CUST-1034,2025-04-24,,0,Yearly,Enterprise,169.15,21,18-24,Female,Europe,SMB,,0,9,Credit Card
+CUST-1035,2025-04-12,,0,Yearly,Enterprise,169.15,9,25-34,Female,North America,Enterprise,,0,6,Bank Transfer
+CUST-1036,2025-05-24,,0,Yearly,Basic,16.15,5,25-34,Male,North America,SMB,,2,7,Apple Pay
+CUST-1037,2025-10-29,,0,Yearly,Basic,16.15,14,35-44,Female,North America,Individual,,1,7,Credit Card
+CUST-1038,2025-07-13,2025-08-12,1,Monthly,Basic,19,1,45-54,Female,North America,Individual,Low product usage,1,6,PayPal
+CUST-1039,2025-08-04,,0,Monthly,Pro,49,11,45-54,Female,Europe,Mid-Market,,0,9,PayPal
+CUST-1040,2025-10-27,,0,Yearly,Enterprise,169.15,13,45-54,Female,North America,Enterprise,,1,9,Bank Transfer
+CUST-1041,2025-04-30,,0,Yearly,Pro,41.65,19,35-44,Female,Europe,Mid-Market,,1,7,Credit Card
+CUST-1042,2025-08-01,2025-11-29,1,Monthly,Basic,19,4,35-44,Male,North America,Individual,Price too high,2,4,Apple Pay
+CUST-1043,2025-05-17,,0,Monthly,Basic,19,12,35-44,Male,Europe,Individual,,0,8,Apple Pay
+CUST-1044,2025-11-10,2026-05-09,1,Monthly,Pro,49,6,35-44,Female,Europe,Individual,Price too high,6,2,Credit Card
+CUST-1045,2025-04-23,,0,Yearly,Basic,16.15,20,25-34,Female,North America,SMB,,2,7,Bank Transfer
+CUST-1046,2025-02-07,,0,Monthly,Pro,49,7,35-44,Male,Latin America,SMB,,2,6,Bank Transfer
+CUST-1047,2025-06-05,,0,Yearly,Pro,41.65,12,18-24,Male,Asia Pacific,Mid-Market,,0,10,Bank Transfer
+CUST-1048,2025-05-04,,0,Monthly,Basic,19,7,45-54,Male,Asia Pacific,Individual,,0,10,Credit Card
+CUST-1049,2025-04-24,2025-11-20,1,Yearly,Basic,16.15,7,35-44,Male,Europe,Individual,Poor customer support,4,5,Credit Card
+CUST-1050,2025-06-01,,0,Monthly,Pro,49,13,25-34,Female,Asia Pacific,SMB,,1,10,Apple Pay
+CUST-1051,2025-04-08,2025-09-05,1,Yearly,Basic,16.15,5,35-44,Female,North America,SMB,Price too high,3,2,Credit Card
+CUST-1052,2025-10-03,,0,Yearly,Pro,41.65,18,25-34,Female,Europe,Mid-Market,,2,10,PayPal
+CUST-1053,2025-02-26,2025-08-25,1,Monthly,Basic,19,6,35-44,Female,Europe,Individual,Missing key features,3,6,Credit Card
+CUST-1054,2025-09-02,,0,Monthly,Enterprise,199,16,35-44,Female,North America,SMB,,0,8,Credit Card
+CUST-1055,2025-03-02,,0,Monthly,Pro,49,2,35-44,Male,Europe,Individual,,2,7,PayPal
+CUST-1056,2025-05-08,,0,Monthly,Basic,19,12,35-44,Female,North America,SMB,,2,8,Credit Card
+CUST-1057,2025-11-10,,0,Monthly,Enterprise,199,12,18-24,Male,Europe,Mid-Market,,1,7,Credit Card
+CUST-1058,2025-01-02,,0,Monthly,Enterprise,199,7,25-34,Female,Asia Pacific,Enterprise,,1,6,PayPal
+CUST-1059,2025-02-06,,0,Monthly,Pro,49,6,35-44,Male,Asia Pacific,Individual,,1,6,Credit Card
+CUST-1060,2025-09-18,,0,Yearly,Enterprise,169.15,7,18-24,Female,Asia Pacific,Enterprise,,2,7,Apple Pay
+CUST-1061,2025-05-17,2026-07-11,1,Yearly,Basic,16.15,14,18-24,Female,Asia Pacific,Individual,Budget cuts,6,3,Bank Transfer
+CUST-1062,2025-02-18,,0,Monthly,Pro,49,13,25-34,Female,North America,Individual,,2,7,PayPal
+CUST-1063,2025-01-19,,0,Monthly,Pro,49,8,35-44,Male,Europe,Individual,,2,7,Credit Card
+CUST-1064,2025-01-04,,0,Yearly,Pro,41.65,9,25-34,Male,North America,Enterprise,,1,6,Apple Pay
+CUST-1065,2025-01-26,,0,Monthly,Basic,19,5,45-54,Male,North America,Individual,,2,8,PayPal
+CUST-1066,2025-07-30,,0,Monthly,Pro,49,3,45-54,Male,North America,Individual,,0,9,Credit Card
+CUST-1067,2025-07-11,2025-11-08,1,Monthly,Pro,49,4,25-34,Female,North America,Mid-Market,Switched to competitor,1,3,Bank Transfer
+CUST-1068,2025-07-06,,0,Yearly,Basic,16.15,11,55+,Male,Asia Pacific,Individual,,1,8,Credit Card
+CUST-1069,2025-03-03,2026-02-26,1,Yearly,Basic,16.15,12,25-34,Female,Asia Pacific,Individual,Switched to competitor,1,3,Bank Transfer
+CUST-1070,2025-03-10,2025-04-09,1,Monthly,Pro,49,1,25-34,Male,Europe,Individual,Missing key features,2,4,Credit Card
+CUST-1071,2025-05-03,,0,Yearly,Enterprise,169.15,11,45-54,Male,North America,Enterprise,,1,10,Bank Transfer
+CUST-1072,2025-07-24,,0,Yearly,Basic,16.15,13,35-44,Female,North America,Individual,,1,8,PayPal
+CUST-1073,2025-10-23,,0,Monthly,Pro,49,10,18-24,Male,Europe,Individual,,0,9,Credit Card
+CUST-1074,2025-06-06,,0,Monthly,Basic,19,20,35-44,Female,North America,Individual,,1,8,Bank Transfer
+CUST-1075,2025-05-23,,0,Monthly,Basic,19,7,18-24,Male,North America,Individual,,1,6,Credit Card
+CUST-1076,2025-04-03,,0,Yearly,Basic,16.15,13,25-34,Male,North America,Individual,,2,10,Credit Card
+CUST-1077,2025-10-17,2025-12-16,1,Monthly,Basic,19,2,25-34,Male,North America,SMB,Switched to competitor,3,2,Credit Card
+CUST-1078,2025-11-23,,0,Monthly,Basic,19,18,25-34,Female,Europe,Individual,,1,8,Credit Card
+CUST-1079,2025-06-17,2025-11-14,1,Yearly,Basic,16.15,5,35-44,Female,Latin America,Individual,Price too high,4,2,Bank Transfer
+CUST-1080,2025-07-02,,0,Yearly,Pro,41.65,11,35-44,Male,Latin America,SMB,,2,7,Credit Card
+CUST-1081,2025-08-03,2025-11-01,1,Yearly,Basic,16.15,3,35-44,Non-Binary,North America,SMB,Missing key features,5,6,Credit Card
+CUST-1082,2025-08-31,,0,Monthly,Enterprise,199,21,45-54,Male,North America,SMB,,1,7,Credit Card
+CUST-1083,2025-08-26,,0,Monthly,Basic,19,8,25-34,Female,North America,Individual,,1,7,Credit Card
+CUST-1084,2025-03-14,2026-05-08,1,Yearly,Basic,16.15,14,18-24,Male,Asia Pacific,Individual,Switched to competitor,2,1,PayPal
+CUST-1085,2025-09-04,,0,Monthly,Pro,49,15,45-54,Male,Europe,SMB,,1,7,Credit Card
+CUST-1086,2025-02-07,,0,Yearly,Basic,16.15,18,18-24,Male,Europe,Individual,,2,6,Credit Card
+CUST-1087,2025-11-28,,0,Yearly,Basic,16.15,3,35-44,Non-Binary,North America,Mid-Market,,1,9,Credit Card
+CUST-1088,2025-07-11,,0,Monthly,Pro,49,15,18-24,Male,North America,SMB,,1,9,Bank Transfer
+CUST-1089,2025-09-26,,0,Yearly,Enterprise,169.15,4,25-34,Male,North America,Enterprise,,0,8,Credit Card
+CUST-1090,2025-06-17,2026-01-13,1,Monthly,Basic,19,7,35-44,Male,North America,Individual,Technical / reliability issues,3,5,PayPal
+CUST-1091,2025-10-20,2026-06-17,1,Yearly,Basic,16.15,8,25-34,Female,Europe,Individual,Technical / reliability issues,6,3,Bank Transfer
+CUST-1092,2025-06-03,,0,Yearly,Enterprise,169.15,2,35-44,Male,North America,Mid-Market,,2,10,PayPal
+CUST-1093,2025-10-02,,0,Monthly,Pro,49,8,18-24,Male,North America,SMB,,0,8,Credit Card
+CUST-1094,2025-10-01,,0,Monthly,Basic,19,3,25-34,Male,North America,Individual,,0,9,PayPal
+CUST-1095,2025-05-24,,0,Yearly,Pro,41.65,3,45-54,Male,North America,SMB,,0,9,Credit Card
+CUST-1096,2025-07-09,,0,Monthly,Enterprise,199,2,35-44,Male,Europe,Enterprise,,2,8,PayPal
+CUST-1097,2025-09-21,,0,Monthly,Basic,19,11,25-34,Female,Asia Pacific,SMB,,0,10,Credit Card
+CUST-1098,2025-05-30,2025-06-29,1,Monthly,Basic,19,1,25-34,Male,Europe,Individual,Missing key features,6,4,Credit Card
+CUST-1099,2025-03-26,2025-07-24,1,Monthly,Pro,49,4,25-34,Non-Binary,North America,SMB,Budget cuts,4,2,Credit Card
+CUST-1100,2025-08-27,,0,Monthly,Basic,19,14,25-34,Male,Latin America,Mid-Market,,2,6,PayPal
+CUST-1101,2025-06-02,2025-07-02,1,Monthly,Pro,49,1,55+,Male,North America,SMB,Missing key features,1,4,Credit Card
+CUST-1102,2025-11-21,,0,Yearly,Basic,16.15,16,35-44,Female,Europe,Individual,,0,6,Bank Transfer
+CUST-1103,2025-02-14,,0,Monthly,Basic,19,6,35-44,Male,North America,Individual,,2,10,Credit Card
+CUST-1104,2025-11-20,,0,Yearly,Pro,41.65,11,18-24,Male,Europe,SMB,,1,6,Bank Transfer
+CUST-1105,2025-07-20,,0,Yearly,Enterprise,169.15,9,25-34,Male,Europe,Mid-Market,,0,9,Credit Card
+CUST-1106,2025-11-03,,0,Yearly,Pro,41.65,4,35-44,Non-Binary,North America,SMB,,2,6,Credit Card
+CUST-1107,2025-01-27,,0,Monthly,Basic,19,9,55+,Male,North America,Individual,,2,10,Credit Card
+CUST-1108,2025-07-06,,0,Yearly,Pro,41.65,21,35-44,Female,Europe,Mid-Market,,2,6,Credit Card
+CUST-1109,2025-09-27,,0,Monthly,Basic,19,17,35-44,Male,Europe,Individual,,1,8,Credit Card
+CUST-1110,2025-11-23,,0,Monthly,Enterprise,199,17,18-24,Female,Asia Pacific,SMB,,2,7,Credit Card
+CUST-1111,2025-06-25,2026-05-21,1,Yearly,Pro,41.65,11,45-54,Female,Asia Pacific,Individual,Missing key features,3,4,Credit Card
+CUST-1112,2025-01-22,2025-05-22,1,Monthly,Basic,19,4,35-44,Female,Europe,Individual,Missing key features,2,3,PayPal
+CUST-1113,2025-05-29,,0,Yearly,Pro,41.65,11,25-34,Female,Europe,Enterprise,,0,8,Credit Card
+CUST-1114,2025-07-18,,0,Yearly,Enterprise,169.15,9,18-24,Male,Asia Pacific,Enterprise,,0,10,Credit Card
+CUST-1115,2025-01-29,,0,Monthly,Basic,19,16,25-34,Female,Europe,Individual,,1,8,PayPal
+CUST-1116,2025-09-19,,0,Yearly,Basic,16.15,8,25-34,Male,North America,SMB,,0,10,Credit Card
+CUST-1117,2025-07-26,2025-12-23,1,Yearly,Pro,41.65,5,35-44,Male,Europe,Individual,Technical / reliability issues,2,4,PayPal
+CUST-1118,2025-11-25,,0,Yearly,Pro,41.65,20,25-34,Female,Asia Pacific,Individual,,2,6,Credit Card
+CUST-1119,2025-04-09,,0,Monthly,Basic,19,15,55+,Female,Latin America,Individual,,1,7,Credit Card
+CUST-1120,2025-09-15,2026-03-14,1,Monthly,Pro,49,6,45-54,Female,Asia Pacific,Individual,Switched to competitor,4,2,PayPal
+CUST-1121,2025-01-13,2025-03-14,1,Monthly,Basic,19,2,45-54,Male,Asia Pacific,Individual,Switched to competitor,4,3,Bank Transfer
+CUST-1122,2025-08-26,,0,Yearly,Pro,41.65,21,25-34,Male,North America,Individual,,0,6,Bank Transfer
+CUST-1123,2025-05-24,,0,Monthly,Pro,49,12,35-44,Male,Asia Pacific,Individual,,0,6,Credit Card
+CUST-1124,2025-05-06,2025-08-04,1,Yearly,Pro,41.65,3,18-24,Male,North America,SMB,Budget cuts,1,1,PayPal
+CUST-1125,2025-08-28,2025-11-26,1,Yearly,Basic,16.15,3,25-34,Male,North America,SMB,Price too high,1,5,Credit Card
+CUST-1126,2025-02-02,2025-04-03,1,Monthly,Pro,49,2,25-34,Female,Europe,SMB,Switched to competitor,1,5,Bank Transfer
+CUST-1127,2025-01-17,,0,Monthly,Pro,49,16,25-34,Male,North America,Individual,,0,7,Credit Card
+CUST-1128,2025-11-27,,0,Yearly,Enterprise,169.15,15,25-34,Male,North America,Enterprise,,1,7,Credit Card
+CUST-1129,2025-10-11,2026-04-09,1,Monthly,Pro,49,6,45-54,Female,Asia Pacific,SMB,Poor customer support,1,4,Credit Card
+CUST-1130,2025-03-26,,0,Yearly,Pro,41.65,3,35-44,Male,Asia Pacific,Individual,,0,9,Apple Pay
+CUST-1131,2025-04-16,,0,Monthly,Enterprise,199,20,55+,Male,Europe,Mid-Market,,0,9,PayPal
+CUST-1132,2025-03-12,,0,Yearly,Enterprise,169.15,4,35-44,Female,Latin America,Enterprise,,0,9,PayPal
+CUST-1133,2025-09-11,2026-01-09,1,Monthly,Pro,49,4,55+,Male,Asia Pacific,SMB,Poor customer support,4,6,Apple Pay
+CUST-1134,2025-11-20,2026-02-18,1,Yearly,Basic,16.15,3,55+,Male,North America,Individual,Price too high,3,2,Bank Transfer
+CUST-1135,2025-02-04,,0,Yearly,Enterprise,169.15,18,35-44,Female,North America,SMB,,1,8,Apple Pay
+CUST-1136,2025-06-19,2025-09-17,1,Monthly,Basic,19,3,35-44,Male,Europe,Mid-Market,Poor customer support,6,4,Credit Card
+CUST-1137,2025-06-14,,0,Yearly,Enterprise,169.15,20,18-24,Female,Europe,Enterprise,,2,7,Credit Card
+CUST-1138,2025-01-11,2025-03-12,1,Monthly,Pro,49,2,25-34,Male,North America,Individual,Price too high,6,2,PayPal
+CUST-1139,2025-06-26,2025-08-25,1,Monthly,Basic,19,2,55+,Male,Europe,Individual,Poor customer support,5,3,Bank Transfer
+CUST-1140,2025-10-29,2026-02-26,1,Monthly,Basic,19,4,35-44,Male,North America,SMB,Switched to competitor,3,1,PayPal
+CUST-1141,2025-04-25,,0,Monthly,Pro,49,5,35-44,Female,North America,Individual,,2,9,Bank Transfer
+CUST-1142,2025-08-11,,0,Monthly,Pro,49,6,25-34,Female,Asia Pacific,SMB,,2,9,Credit Card
+CUST-1143,2025-03-03,2025-08-30,1,Monthly,Basic,19,6,55+,Male,North America,SMB,Price too high,3,1,Credit Card
+CUST-1144,2025-01-30,2025-03-01,1,Monthly,Basic,19,1,25-34,Female,North America,Mid-Market,Poor customer support,2,3,Credit Card
+CUST-1145,2025-08-28,,0,Yearly,Basic,16.15,12,18-24,Male,North America,Individual,,0,9,Credit Card
+CUST-1146,2025-10-11,,0,Monthly,Pro,49,9,55+,Female,North America,SMB,,2,10,Bank Transfer
+CUST-1147,2025-02-06,,0,Monthly,Basic,19,14,25-34,Non-Binary,Asia Pacific,Individual,,0,6,Credit Card
+CUST-1148,2025-08-15,,0,Yearly,Pro,41.65,2,25-34,Female,Europe,Mid-Market,,1,7,Credit Card
+CUST-1149,2025-01-04,,0,Yearly,Enterprise,169.15,8,55+,Male,North America,Mid-Market,,2,7,Credit Card
+CUST-1150,2025-03-19,,0,Yearly,Pro,41.65,17,55+,Male,Europe,SMB,,1,10,PayPal
+CUST-1151,2025-11-18,,0,Monthly,Basic,19,3,25-34,Female,Latin America,SMB,,2,7,Bank Transfer
+CUST-1152,2025-06-08,,0,Yearly,Pro,41.65,10,45-54,Male,North America,SMB,,1,10,PayPal
+CUST-1153,2025-10-05,,0,Monthly,Basic,19,2,25-34,Female,North America,SMB,,1,7,Bank Transfer
+CUST-1154,2025-08-21,,0,Monthly,Basic,19,19,35-44,Female,Europe,SMB,,2,6,Credit Card
+CUST-1155,2025-07-01,,0,Yearly,Pro,41.65,10,18-24,Female,North America,SMB,,1,10,Credit Card
+CUST-1156,2025-04-11,2026-03-07,1,Yearly,Pro,41.65,11,35-44,Male,Europe,Mid-Market,Poor customer support,6,6,PayPal
+CUST-1157,2025-01-17,2025-08-15,1,Monthly,Pro,49,7,25-34,Male,North America,SMB,Switched to competitor,6,2,PayPal
+CUST-1158,2025-03-16,,0,Monthly,Basic,19,12,25-34,Female,Asia Pacific,Individual,,0,9,Apple Pay
+CUST-1159,2025-12-03,,0,Monthly,Basic,19,5,35-44,Female,North America,Individual,,0,9,PayPal
+CUST-1160,2025-08-29,,0,Monthly,Enterprise,199,8,18-24,Female,Latin America,Mid-Market,,1,8,PayPal
+CUST-1161,2025-12-01,2025-12-31,1,Yearly,Basic,16.15,1,25-34,Male,Asia Pacific,Individual,Price too high,2,6,Credit Card
+CUST-1162,2025-08-23,,0,Monthly,Basic,19,17,35-44,Female,Europe,Individual,,2,9,PayPal
+CUST-1163,2025-07-21,2026-01-17,1,Monthly,Enterprise,199,6,45-54,Male,Europe,SMB,Switched to competitor,2,5,Bank Transfer
+CUST-1164,2025-08-14,2026-03-12,1,Monthly,Pro,49,7,25-34,Female,North America,SMB,Budget cuts,3,2,Credit Card
+CUST-1165,2025-10-12,2026-01-10,1,Monthly,Basic,19,3,25-34,Female,Asia Pacific,SMB,Price too high,3,6,PayPal
+CUST-1166,2025-09-16,2026-01-14,1,Yearly,Pro,41.65,4,45-54,Male,North America,Individual,Switched to competitor,6,6,Bank Transfer
+CUST-1167,2025-08-14,,0,Monthly,Pro,49,9,45-54,Male,North America,SMB,,1,6,PayPal
+CUST-1168,2025-06-16,,0,Yearly,Basic,16.15,7,25-34,Non-Binary,North America,Mid-Market,,1,9,PayPal
+CUST-1169,2025-07-02,,0,Monthly,Pro,49,10,25-34,Male,Europe,Enterprise,,1,8,Credit Card
+CUST-1170,2025-01-15,,0,Monthly,Basic,19,20,35-44,Male,North America,Individual,,2,10,PayPal
+CUST-1171,2025-10-07,,0,Yearly,Enterprise,169.15,11,25-34,Male,Europe,Enterprise,,1,7,Credit Card
+CUST-1172,2025-06-13,,0,Yearly,Pro,41.65,15,25-34,Female,Europe,Mid-Market,,1,8,Credit Card
+CUST-1173,2025-07-24,2025-08-23,1,Yearly,Basic,16.15,1,25-34,Male,North America,Individual,Poor customer support,5,4,PayPal
+CUST-1174,2025-01-08,,0,Monthly,Pro,49,15,25-34,Non-Binary,North America,SMB,,2,9,Credit Card
+CUST-1175,2025-12-01,2026-03-01,1,Monthly,Basic,19,3,18-24,Female,North America,Individual,Price too high,4,3,PayPal
+CUST-1176,2025-05-22,,0,Yearly,Basic,16.15,11,25-34,Female,North America,Individual,,0,10,Credit Card
+CUST-1177,2025-09-02,2026-01-30,1,Monthly,Basic,19,5,18-24,Male,North America,Individual,Technical / reliability issues,4,6,Apple Pay
+CUST-1178,2025-08-30,,0,Monthly,Pro,49,11,25-34,Female,Europe,Individual,,1,7,Apple Pay
+CUST-1179,2025-06-12,,0,Yearly,Enterprise,169.15,18,55+,Non-Binary,North America,Mid-Market,,1,7,Bank Transfer
+CUST-1180,2025-07-30,,0,Yearly,Pro,41.65,7,25-34,Male,Asia Pacific,SMB,,2,10,PayPal
+CUST-1181,2025-01-12,,0,Yearly,Pro,41.65,20,35-44,Male,North America,Enterprise,,1,7,Credit Card
+CUST-1182,2025-09-07,,0,Yearly,Pro,41.65,20,18-24,Male,North America,Enterprise,,2,6,Credit Card
+CUST-1183,2025-08-26,2025-10-25,1,Monthly,Basic,19,2,45-54,Female,Latin America,Individual,Missing key features,6,3,Credit Card
+CUST-1184,2025-08-29,,0,Monthly,Pro,49,9,55+,Male,Europe,SMB,,2,8,Credit Card
+CUST-1185,2025-01-12,,0,Yearly,Enterprise,169.15,18,35-44,Male,North America,Mid-Market,,0,7,PayPal
+CUST-1186,2025-04-15,2025-10-12,1,Monthly,Pro,49,6,25-34,Male,Asia Pacific,Mid-Market,Price too high,2,3,Apple Pay
+CUST-1187,2025-04-02,,0,Yearly,Pro,41.65,20,18-24,Female,North America,Mid-Market,,2,10,Credit Card
+CUST-1188,2025-02-26,2025-08-25,1,Monthly,Basic,19,6,45-54,Male,Latin America,Individual,Price too high,5,4,Bank Transfer
+CUST-1189,2025-10-17,2026-04-15,1,Monthly,Pro,49,6,55+,Female,Asia Pacific,SMB,Missing key features,6,1,Credit Card
+CUST-1190,2025-11-07,2026-04-06,1,Monthly,Pro,49,5,35-44,Male,North America,Mid-Market,Missing key features,2,3,Bank Transfer
+CUST-1191,2025-04-03,,0,Monthly,Pro,49,16,35-44,Male,Europe,Individual,,1,8,Bank Transfer
+CUST-1192,2025-09-13,,0,Monthly,Pro,49,4,18-24,Female,Asia Pacific,Individual,,1,8,Credit Card
+CUST-1193,2025-06-24,2025-10-22,1,Monthly,Basic,19,4,25-34,Female,Latin America,Individual,Price too high,1,4,Credit Card
+CUST-1194,2025-10-09,2025-12-08,1,Monthly,Pro,49,2,25-34,Male,Latin America,Mid-Market,Missing key features,4,5,PayPal
+CUST-1195,2025-07-19,,0,Yearly,Pro,41.65,4,25-34,Female,North America,Individual,,0,9,Credit Card
+CUST-1196,2025-06-15,,0,Yearly,Pro,41.65,19,45-54,Non-Binary,North America,Individual,,2,6,Credit Card
+CUST-1197,2025-11-13,,0,Yearly,Pro,41.65,11,45-54,Female,Europe,Enterprise,,1,10,Apple Pay
+CUST-1198,2025-06-12,,0,Yearly,Pro,41.65,7,25-34,Female,North America,Mid-Market,,2,7,Credit Card
+CUST-1199,2025-04-18,,0,Monthly,Basic,19,10,55+,Male,Europe,Individual,,2,9,Bank Transfer
+CUST-1200,2025-01-09,2025-05-09,1,Yearly,Basic,16.15,4,55+,Male,Asia Pacific,SMB,Price too high,5,3,Apple Pay
+CUST-1201,2025-05-21,,0,Yearly,Enterprise,169.15,11,55+,Male,Europe,Enterprise,,1,6,Credit Card
+CUST-1202,2025-12-05,2026-05-04,1,Monthly,Basic,19,5,18-24,Female,North America,Individual,Missing key features,4,2,Credit Card
+CUST-1203,2025-03-21,2025-09-17,1,Monthly,Pro,49,6,25-34,Female,Latin America,SMB,Price too high,5,1,Apple Pay
+CUST-1204,2025-03-12,,0,Yearly,Basic,16.15,9,25-34,Female,North America,Mid-Market,,0,7,Bank Transfer
+CUST-1205,2025-01-02,,0,Yearly,Basic,16.15,17,25-34,Male,Asia Pacific,Individual,,2,7,Credit Card
+CUST-1206,2025-09-17,,0,Yearly,Basic,16.15,21,45-54,Female,Asia Pacific,Individual,,1,10,Credit Card
+CUST-1207,2025-03-30,,0,Monthly,Pro,49,20,35-44,Male,Europe,SMB,,1,10,Credit Card
+CUST-1208,2025-08-27,,0,Monthly,Basic,19,14,45-54,Female,Asia Pacific,Mid-Market,,2,6,PayPal
+CUST-1209,2025-07-14,,0,Monthly,Enterprise,199,2,25-34,Male,North America,Enterprise,,1,6,Bank Transfer
+CUST-1210,2025-02-13,,0,Yearly,Enterprise,169.15,4,25-34,Male,North America,SMB,,0,10,Credit Card
+CUST-1211,2025-07-08,2025-10-06,1,Monthly,Basic,19,3,18-24,Female,Europe,Individual,Poor customer support,6,1,Credit Card
+CUST-1212,2025-01-01,,0,Monthly,Basic,19,18,45-54,Female,Asia Pacific,Individual,,1,10,PayPal
+CUST-1213,2025-08-19,2025-09-18,1,Yearly,Basic,16.15,1,25-34,Male,Europe,SMB,Price too high,2,6,Credit Card
+CUST-1214,2025-05-19,,0,Monthly,Pro,49,11,18-24,Female,North America,SMB,,1,8,Credit Card
+CUST-1215,2025-09-04,,0,Monthly,Basic,19,19,35-44,Female,Europe,Individual,,2,9,Credit Card
+CUST-1216,2025-11-13,,0,Yearly,Basic,16.15,6,45-54,Female,North America,SMB,,1,9,Credit Card
+CUST-1217,2025-09-04,,0,Yearly,Enterprise,169.15,7,45-54,Female,North America,Enterprise,,2,7,Credit Card
+CUST-1218,2025-01-04,,0,Yearly,Enterprise,169.15,15,25-34,Female,Asia Pacific,Enterprise,,1,8,Bank Transfer
+CUST-1219,2025-06-11,,0,Monthly,Basic,19,14,25-34,Male,Europe,Individual,,2,10,Credit Card
+CUST-1220,2025-02-07,,0,Monthly,Basic,19,7,25-34,Female,Europe,SMB,,1,8,PayPal
+CUST-1221,2025-05-29,2025-06-28,1,Monthly,Pro,49,1,35-44,Male,North America,Mid-Market,Poor customer support,4,4,Credit Card
+CUST-1222,2025-01-12,,0,Yearly,Pro,41.65,3,35-44,Male,North America,Individual,,1,8,Credit Card
+CUST-1223,2025-02-01,2025-03-03,1,Monthly,Pro,49,1,25-34,Male,Latin America,Individual,Budget cuts,6,4,Credit Card
+CUST-1224,2025-11-10,,0,Yearly,Basic,16.15,20,45-54,Male,North America,Individual,,2,10,Credit Card
+CUST-1225,2025-09-16,2025-11-15,1,Monthly,Basic,19,2,55+,Female,North America,Individual,Poor customer support,1,6,Credit Card
+CUST-1226,2025-10-05,,0,Monthly,Pro,49,10,18-24,Female,Asia Pacific,Individual,,2,6,Credit Card
+CUST-1227,2025-03-30,2025-05-29,1,Monthly,Pro,49,2,25-34,Female,North America,Individual,Price too high,4,6,Bank Transfer
+CUST-1228,2025-01-07,2025-06-06,1,Monthly,Basic,19,5,25-34,Male,North America,SMB,Price too high,3,6,Apple Pay
+CUST-1229,2025-02-07,,0,Yearly,Pro,41.65,10,18-24,Female,Asia Pacific,SMB,,0,8,PayPal
+CUST-1230,2025-12-06,2026-07-04,1,Monthly,Pro,49,7,35-44,Female,North America,Individual,Technical / reliability issues,6,2,PayPal
+CUST-1231,2025-02-26,,0,Monthly,Basic,19,10,35-44,Female,Europe,Individual,,2,8,PayPal
+CUST-1232,2025-08-22,,0,Yearly,Basic,16.15,3,25-34,Female,North America,Mid-Market,,2,8,Credit Card
+CUST-1233,2025-11-30,2026-05-29,1,Monthly,Basic,19,6,35-44,Female,Asia Pacific,Individual,Missing key features,1,3,Credit Card
+CUST-1234,2025-09-02,,0,Monthly,Pro,49,15,35-44,Male,North America,SMB,,0,9,Credit Card
+CUST-1235,2025-01-23,,0,Yearly,Pro,41.65,10,35-44,Female,Europe,SMB,,0,10,Credit Card
+CUST-1236,2025-02-12,,0,Yearly,Basic,16.15,19,18-24,Male,North America,Individual,,0,7,Credit Card
+CUST-1237,2025-01-29,,0,Monthly,Pro,49,10,55+,Female,North America,SMB,,2,9,Credit Card
+CUST-1238,2025-04-28,,0,Yearly,Basic,16.15,19,35-44,Male,Europe,Mid-Market,,1,8,PayPal
+CUST-1239,2025-03-10,,0,Yearly,Basic,16.15,19,25-34,Female,Europe,Individual,,2,8,Credit Card
+CUST-1240,2025-08-01,2025-08-31,1,Monthly,Basic,19,1,25-34,Male,Europe,Individual,Missing key features,2,6,PayPal
+CUST-1241,2025-10-09,,0,Yearly,Basic,16.15,13,55+,Female,Europe,Individual,,2,7,Credit Card
+CUST-1242,2025-03-27,2025-08-24,1,Monthly,Enterprise,199,5,45-54,Female,North America,SMB,Price too high,2,6,Credit Card
+CUST-1243,2025-08-21,,0,Yearly,Basic,16.15,5,25-34,Male,North America,Mid-Market,,2,7,Credit Card
+CUST-1244,2025-09-09,2026-02-06,1,Monthly,Basic,19,5,55+,Male,North America,Individual,Price too high,1,6,Bank Transfer
+CUST-1245,2025-10-13,,0,Monthly,Pro,49,7,55+,Male,Europe,SMB,,0,7,Credit Card
+CUST-1246,2025-07-18,2025-08-17,1,Monthly,Basic,19,1,35-44,Female,Europe,Individual,Poor customer support,2,3,Credit Card
+CUST-1247,2025-05-28,,0,Monthly,Enterprise,199,7,55+,Female,Asia Pacific,SMB,,0,7,Apple Pay
+CUST-1248,2025-04-08,2025-07-07,1,Monthly,Basic,19,3,18-24,Female,Europe,SMB,Switched to competitor,6,1,Credit Card
+CUST-1249,2025-01-06,,0,Monthly,Pro,49,4,25-34,Male,Asia Pacific,SMB,,1,6,Apple Pay
+CUST-1250,2025-11-05,2025-12-05,1,Monthly,Basic,19,1,25-34,Female,North America,Individual,Price too high,1,6,Credit Card
+CUST-1251,2025-08-18,,0,Monthly,Pro,49,3,35-44,Female,North America,Individual,,1,10,Credit Card
+CUST-1252,2025-09-27,2026-01-25,1,Monthly,Basic,19,4,35-44,Female,Asia Pacific,Individual,Low product usage,4,5,Credit Card
+CUST-1253,2025-01-17,,0,Monthly,Pro,49,21,35-44,Male,Asia Pacific,Individual,,1,8,Credit Card
+CUST-1254,2025-01-04,2025-05-04,1,Monthly,Pro,49,4,35-44,Female,North America,Mid-Market,Technical / reliability issues,4,1,Bank Transfer
+CUST-1255,2025-03-17,,0,Yearly,Pro,41.65,3,35-44,Male,North America,Individual,,0,9,Bank Transfer
+CUST-1256,2025-12-03,,0,Yearly,Basic,16.15,13,45-54,Male,North America,Individual,,2,6,PayPal
+CUST-1257,2025-08-17,,0,Yearly,Pro,41.65,2,55+,Female,North America,Individual,,1,7,PayPal
+CUST-1258,2025-06-12,,0,Yearly,Enterprise,169.15,2,25-34,Female,Asia Pacific,Enterprise,,2,10,Bank Transfer
+CUST-1259,2025-04-27,,0,Yearly,Basic,16.15,18,45-54,Male,North America,Individual,,2,9,Credit Card
+CUST-1260,2025-06-23,,0,Yearly,Pro,41.65,14,25-34,Male,North America,SMB,,1,6,Credit Card
+CUST-1261,2025-03-21,2025-08-18,1,Monthly,Pro,49,5,25-34,Female,Europe,SMB,Low product usage,5,4,Credit Card
+CUST-1262,2025-01-31,,0,Yearly,Basic,16.15,12,35-44,Male,Latin America,Mid-Market,,0,9,Bank Transfer
+CUST-1263,2025-05-07,2025-11-03,1,Monthly,Basic,19,6,35-44,Female,North America,Mid-Market,Switched to competitor,3,1,PayPal
+CUST-1264,2025-02-14,,0,Yearly,Basic,16.15,17,25-34,Female,North America,Mid-Market,,2,6,Apple Pay
+CUST-1265,2025-11-08,,0,Monthly,Pro,49,16,45-54,Female,Asia Pacific,SMB,,2,10,Credit Card
+CUST-1266,2025-01-01,,0,Monthly,Basic,19,11,55+,Male,Europe,Mid-Market,,2,9,Bank Transfer
+CUST-1267,2025-07-25,2026-01-21,1,Monthly,Pro,49,6,55+,Male,Latin America,SMB,Price too high,1,5,PayPal
+CUST-1268,2025-07-04,,0,Monthly,Enterprise,199,20,18-24,Female,Europe,SMB,,0,10,Bank Transfer
+CUST-1269,2025-02-10,,0,Yearly,Basic,16.15,21,55+,Female,North America,SMB,,0,9,Credit Card
+CUST-1270,2025-01-26,2025-07-25,1,Monthly,Basic,19,6,25-34,Female,Asia Pacific,Individual,Switched to competitor,5,1,Credit Card
+CUST-1271,2025-04-20,,0,Yearly,Enterprise,169.15,16,35-44,Male,Europe,Mid-Market,,2,6,PayPal
+CUST-1272,2025-07-02,,0,Monthly,Pro,49,19,18-24,Non-Binary,North America,SMB,,2,6,Bank Transfer
+CUST-1273,2025-06-23,,0,Yearly,Basic,16.15,11,25-34,Male,North America,SMB,,1,6,Bank Transfer
+CUST-1274,2025-11-04,,0,Monthly,Pro,49,9,45-54,Male,North America,SMB,,1,9,PayPal
+CUST-1275,2025-02-28,,0,Yearly,Pro,41.65,20,18-24,Non-Binary,North America,Enterprise,,1,6,Credit Card
+CUST-1276,2025-06-23,,0,Monthly,Basic,19,21,45-54,Male,North America,Individual,,2,8,PayPal
+CUST-1277,2025-12-03,2026-06-01,1,Monthly,Pro,49,6,45-54,Female,North America,Individual,Poor customer support,5,4,Bank Transfer
+CUST-1278,2025-07-04,2025-09-02,1,Yearly,Basic,16.15,2,35-44,Female,North America,Individual,Poor customer support,3,5,Bank Transfer
+CUST-1279,2025-02-08,,0,Monthly,Enterprise,199,8,35-44,Female,North America,SMB,,1,10,Credit Card
+CUST-1280,2025-10-27,2026-05-25,1,Monthly,Pro,49,7,35-44,Female,North America,Individual,Poor customer support,5,1,Credit Card
+CUST-1281,2025-10-01,,0,Monthly,Basic,19,18,18-24,Male,North America,SMB,,0,9,Bank Transfer
+CUST-1282,2025-10-03,,0,Monthly,Basic,19,7,18-24,Male,North America,SMB,,1,8,Credit Card
+CUST-1283,2025-05-15,,0,Yearly,Pro,41.65,9,35-44,Male,Asia Pacific,Mid-Market,,1,6,Credit Card
+CUST-1284,2025-06-12,,0,Yearly,Pro,41.65,14,35-44,Male,Europe,Enterprise,,2,8,Bank Transfer
+CUST-1285,2025-11-10,,0,Yearly,Pro,41.65,6,45-54,Female,North America,Individual,,1,8,Credit Card
+CUST-1286,2025-10-06,,0,Yearly,Enterprise,169.15,12,18-24,Female,Europe,Enterprise,,2,6,PayPal
+CUST-1287,2025-06-06,,0,Yearly,Pro,41.65,10,35-44,Female,Latin America,Mid-Market,,0,10,Bank Transfer
+CUST-1288,2025-09-11,2026-04-09,1,Monthly,Enterprise,199,7,25-34,Male,North America,SMB,Missing key features,4,1,Credit Card
+CUST-1289,2025-10-08,,0,Monthly,Pro,49,19,18-24,Male,Europe,Individual,,2,10,Credit Card
+CUST-1290,2025-03-25,2025-08-22,1,Monthly,Basic,19,5,45-54,Female,North America,Individual,Technical / reliability issues,2,6,Credit Card
+CUST-1291,2025-04-21,2025-06-20,1,Monthly,Basic,19,2,45-54,Male,Europe,Individual,Missing key features,6,3,Credit Card
+CUST-1292,2025-06-08,,0,Monthly,Enterprise,199,10,25-34,Non-Binary,Europe,SMB,,1,6,PayPal
+CUST-1293,2025-03-29,2025-08-26,1,Monthly,Enterprise,199,5,45-54,Female,Europe,Enterprise,Switched to competitor,4,4,Credit Card
+CUST-1294,2025-11-02,,0,Yearly,Pro,41.65,3,18-24,Female,Europe,Enterprise,,2,10,Credit Card
+CUST-1295,2025-09-01,,0,Yearly,Basic,16.15,9,35-44,Male,North America,Mid-Market,,0,7,Credit Card
+CUST-1296,2025-03-30,,0,Yearly,Enterprise,169.15,3,35-44,Male,North America,Enterprise,,1,8,Credit Card
+CUST-1297,2025-03-17,,0,Monthly,Basic,19,21,35-44,Female,Europe,Mid-Market,,1,10,Credit Card
+CUST-1298,2025-08-09,2026-09-03,1,Yearly,Basic,16.15,13,25-34,Female,Latin America,SMB,Low product usage,4,4,PayPal
+CUST-1299,2025-05-08,,0,Monthly,Basic,19,6,35-44,Male,Europe,Individual,,1,9,PayPal
+CUST-1300,2025-12-06,,0,Monthly,Pro,49,10,45-54,Male,North America,Individual,,0,10,Credit Card
+CUST-1301,2025-04-27,,0,Monthly,Basic,19,12,25-34,Male,Asia Pacific,Mid-Market,,0,10,PayPal
+CUST-1302,2025-02-26,,0,Yearly,Basic,16.15,8,45-54,Female,Asia Pacific,Individual,,1,8,Credit Card
+CUST-1303,2025-01-04,2025-02-03,1,Monthly,Basic,19,1,45-54,Male,North America,Individual,Price too high,3,1,Apple Pay
+CUST-1304,2025-09-17,2026-04-15,1,Monthly,Basic,19,7,18-24,Male,North America,Individual,Price too high,5,5,Credit Card
+CUST-1305,2025-04-10,,0,Monthly,Pro,49,6,35-44,Female,Europe,Individual,,1,10,Bank Transfer
+CUST-1306,2025-01-05,,0,Yearly,Pro,41.65,14,25-34,Female,North America,Enterprise,,2,9,PayPal
+CUST-1307,2025-06-18,2025-11-15,1,Monthly,Basic,19,5,55+,Non-Binary,North America,SMB,Switched to competitor,6,2,Credit Card
+CUST-1308,2025-09-29,,0,Yearly,Enterprise,169.15,15,18-24,Female,North America,Enterprise,,0,10,PayPal
+CUST-1309,2025-07-10,,0,Monthly,Basic,19,20,45-54,Male,Asia Pacific,Individual,,2,9,Credit Card
+CUST-1310,2025-09-26,,0,Yearly,Basic,16.15,7,55+,Male,Europe,Individual,,1,10,Credit Card
+CUST-1311,2025-05-26,,0,Monthly,Enterprise,199,16,45-54,Female,North America,Enterprise,,0,6,Credit Card
+CUST-1312,2025-01-29,2025-08-27,1,Monthly,Pro,49,7,18-24,Female,North America,Individual,Poor customer support,3,5,PayPal
+CUST-1313,2025-12-05,2026-02-03,1,Yearly,Basic,16.15,2,25-34,Female,North America,Mid-Market,Missing key features,4,3,Credit Card
+CUST-1314,2025-01-09,,0,Yearly,Basic,16.15,10,45-54,Male,Europe,SMB,,2,10,Credit Card
+CUST-1315,2025-11-01,,0,Monthly,Basic,19,21,45-54,Male,Europe,Individual,,2,7,PayPal
+CUST-1316,2025-11-05,,0,Monthly,Pro,49,11,35-44,Male,North America,SMB,,1,9,Apple Pay
+CUST-1317,2025-05-04,,0,Monthly,Basic,19,2,45-54,Male,Europe,Individual,,1,7,PayPal
+CUST-1318,2025-08-03,,0,Yearly,Basic,16.15,5,45-54,Female,Asia Pacific,Mid-Market,,1,8,Credit Card
+CUST-1319,2025-05-26,2025-09-23,1,Yearly,Basic,16.15,4,45-54,Female,Europe,Mid-Market,Missing key features,4,2,Apple Pay
+CUST-1320,2025-03-06,,0,Monthly,Basic,19,14,18-24,Male,Europe,Individual,,0,8,Credit Card
+CUST-1321,2025-06-01,,0,Yearly,Basic,16.15,15,25-34,Female,North America,Individual,,1,10,Bank Transfer
+CUST-1322,2025-04-26,,0,Yearly,Pro,41.65,5,25-34,Male,Latin America,Individual,,2,10,Apple Pay
+CUST-1323,2025-03-22,2025-07-20,1,Yearly,Basic,16.15,4,25-34,Female,Latin America,Individual,Low product usage,6,2,PayPal
+CUST-1324,2025-11-13,,0,Yearly,Basic,16.15,6,45-54,Male,Europe,SMB,,1,8,PayPal
+CUST-1325,2025-05-15,,0,Monthly,Basic,19,3,25-34,Female,North America,Individual,,0,6,PayPal
+CUST-1326,2025-04-09,,0,Monthly,Basic,19,2,35-44,Female,Asia Pacific,Individual,,2,7,Credit Card
+CUST-1327,2025-05-10,,0,Monthly,Basic,19,16,55+,Male,North America,Individual,,2,9,Credit Card
+CUST-1328,2025-06-30,,0,Yearly,Pro,41.65,11,25-34,Female,Europe,SMB,,0,10,PayPal
+CUST-1329,2025-10-08,,0,Yearly,Pro,41.65,6,25-34,Female,North America,Individual,,2,10,Bank Transfer
+CUST-1330,2025-03-12,,0,Yearly,Basic,16.15,8,25-34,Male,Europe,SMB,,1,7,Credit Card
+CUST-1331,2025-04-18,,0,Yearly,Pro,41.65,17,25-34,Female,North America,Enterprise,,2,6,Credit Card
+CUST-1332,2025-07-17,,0,Yearly,Pro,41.65,13,18-24,Male,Latin America,Individual,,2,8,Credit Card
+CUST-1333,2025-09-07,,0,Yearly,Basic,16.15,10,25-34,Female,Asia Pacific,Individual,,2,9,Credit Card
+CUST-1334,2025-04-03,,0,Monthly,Enterprise,199,6,55+,Male,North America,SMB,,0,8,Credit Card
+CUST-1335,2025-07-19,,0,Monthly,Pro,49,14,25-34,Male,Asia Pacific,Mid-Market,,1,10,PayPal
+CUST-1336,2025-09-06,,0,Monthly,Enterprise,199,4,25-34,Male,North America,Enterprise,,1,8,Credit Card
+CUST-1337,2025-02-08,,0,Monthly,Basic,19,21,45-54,Male,Europe,SMB,,0,10,Credit Card
+CUST-1338,2025-06-23,2025-10-21,1,Yearly,Basic,16.15,4,25-34,Female,Europe,Individual,Budget cuts,4,5,Credit Card
+CUST-1339,2025-01-23,,0,Yearly,Basic,16.15,7,45-54,Male,North America,Individual,,0,7,Credit Card
+CUST-1340,2025-09-27,2026-04-25,1,Monthly,Basic,19,7,25-34,Male,North America,Individual,Missing key features,6,6,Credit Card
+CUST-1341,2025-06-27,,0,Yearly,Enterprise,169.15,21,25-34,Male,Latin America,Enterprise,,0,8,Bank Transfer
+CUST-1342,2025-06-01,,0,Monthly,Basic,19,8,45-54,Female,Europe,SMB,,1,8,Bank Transfer
+CUST-1343,2025-04-24,,0,Monthly,Basic,19,3,35-44,Female,North America,Individual,,0,8,PayPal
+CUST-1344,2025-11-15,,0,Monthly,Basic,19,18,25-34,Female,North America,SMB,,0,9,Credit Card
+CUST-1345,2025-05-05,,0,Yearly,Basic,16.15,10,35-44,Male,Asia Pacific,Individual,,2,6,Bank Transfer
+CUST-1346,2025-11-17,,0,Monthly,Basic,19,21,35-44,Male,North America,Individual,,1,10,Credit Card
+CUST-1347,2025-11-26,2026-06-24,1,Monthly,Pro,49,7,35-44,Male,North America,Individual,Technical / reliability issues,4,5,Credit Card
+CUST-1348,2025-02-22,,0,Yearly,Enterprise,169.15,4,45-54,Female,Asia Pacific,Enterprise,,2,9,PayPal
+CUST-1349,2025-01-27,,0,Yearly,Enterprise,169.15,9,45-54,Male,Europe,SMB,,2,6,Credit Card
+CUST-1350,2025-06-20,,0,Yearly,Basic,16.15,19,25-34,Male,Latin America,Mid-Market,,2,8,Credit Card
+CUST-1351,2025-12-06,,0,Monthly,Pro,49,16,18-24,Male,North America,SMB,,0,8,Credit Card
+CUST-1352,2025-01-13,,0,Monthly,Basic,19,4,35-44,Male,North America,Individual,,2,7,PayPal
+CUST-1353,2025-04-16,,0,Monthly,Basic,19,13,45-54,Male,Europe,Individual,,0,7,Credit Card
+CUST-1354,2025-09-11,2026-02-08,1,Monthly,Basic,19,5,25-34,Female,North America,Individual,Price too high,5,1,Bank Transfer
+CUST-1355,2025-04-27,,0,Yearly,Pro,41.65,15,35-44,Male,North America,Mid-Market,,2,7,Credit Card
+CUST-1356,2025-04-10,,0,Monthly,Pro,49,8,35-44,Non-Binary,North America,Mid-Market,,2,7,Bank Transfer
+CUST-1357,2025-09-23,,0,Yearly,Pro,41.65,12,25-34,Male,North America,SMB,,0,8,Credit Card
+CUST-1358,2025-01-15,,0,Yearly,Basic,16.15,10,55+,Non-Binary,Asia Pacific,Individual,,0,10,Apple Pay
+CUST-1359,2025-06-25,,0,Yearly,Enterprise,169.15,10,35-44,Female,Latin America,Enterprise,,1,8,Bank Transfer
+CUST-1360,2025-06-04,,0,Monthly,Basic,19,4,45-54,Male,North America,Individual,,2,10,Credit Card
+CUST-1361,2025-07-11,,0,Yearly,Pro,41.65,11,18-24,Female,Asia Pacific,SMB,,0,8,Credit Card
+CUST-1362,2025-01-14,,0,Monthly,Pro,49,17,18-24,Female,Europe,Individual,,1,6,Bank Transfer
+CUST-1363,2025-04-30,2026-05-25,1,Yearly,Enterprise,169.15,13,25-34,Male,Asia Pacific,Enterprise,Price too high,1,5,Credit Card
+CUST-1364,2025-01-14,,0,Yearly,Basic,16.15,6,35-44,Female,North America,Individual,,1,10,Credit Card
+CUST-1365,2025-10-16,,0,Monthly,Pro,49,17,35-44,Male,Latin America,Mid-Market,,2,8,Credit Card
+CUST-1366,2025-05-17,,0,Yearly,Pro,41.65,17,25-34,Female,Europe,Mid-Market,,2,9,PayPal
+CUST-1367,2025-07-09,,0,Monthly,Basic,19,18,35-44,Female,Europe,SMB,,2,9,Credit Card
+CUST-1368,2025-07-28,,0,Monthly,Pro,49,17,35-44,Male,Asia Pacific,Mid-Market,,0,8,Apple Pay
+CUST-1369,2025-10-18,,0,Yearly,Pro,41.65,19,25-34,Female,Europe,Mid-Market,,2,7,Credit Card
+CUST-1370,2025-03-21,,0,Yearly,Basic,16.15,4,35-44,Male,North America,Individual,,1,8,PayPal
+CUST-1371,2025-05-30,,0,Yearly,Pro,41.65,14,18-24,Female,Europe,Individual,,1,8,PayPal
+CUST-1372,2025-11-06,,0,Yearly,Enterprise,169.15,19,45-54,Male,North America,Mid-Market,,1,6,PayPal
+CUST-1373,2025-07-21,2025-08-20,1,Monthly,Enterprise,199,1,25-34,Male,Latin America,SMB,Price too high,4,1,Bank Transfer
+CUST-1374,2025-11-02,2025-12-02,1,Monthly,Pro,49,1,35-44,Female,Asia Pacific,SMB,Poor customer support,3,6,Credit Card
+CUST-1375,2025-04-18,,0,Monthly,Pro,49,9,25-34,Male,North America,SMB,,1,10,Credit Card
+CUST-1376,2025-07-03,,0,Monthly,Pro,49,21,18-24,Male,Asia Pacific,SMB,,0,8,Credit Card
+CUST-1377,2025-02-21,,0,Yearly,Basic,16.15,11,25-34,Male,North America,SMB,,2,10,Credit Card
+CUST-1378,2025-11-25,,0,Monthly,Pro,49,21,18-24,Female,Asia Pacific,Individual,,2,6,PayPal
+CUST-1379,2025-10-28,,0,Yearly,Pro,41.65,11,55+,Female,North America,Enterprise,,0,6,PayPal
+CUST-1380,2025-10-22,,0,Yearly,Basic,16.15,10,25-34,Non-Binary,North America,Individual,,2,7,Credit Card
+CUST-1381,2025-10-24,,0,Yearly,Enterprise,169.15,9,25-34,Female,Europe,Enterprise,,1,10,Apple Pay
+CUST-1382,2025-08-22,,0,Monthly,Basic,19,19,25-34,Male,North America,Mid-Market,,1,10,Apple Pay
+CUST-1383,2025-10-09,2026-01-07,1,Monthly,Pro,49,3,25-34,Male,Europe,SMB,Switched to competitor,1,5,Credit Card
+CUST-1384,2025-04-26,2026-04-21,1,Yearly,Pro,41.65,12,18-24,Male,North America,Individual,Switched to competitor,3,2,PayPal
+CUST-1385,2025-01-08,2025-04-08,1,Monthly,Basic,19,3,25-34,Female,North America,Individual,Missing key features,3,5,Credit Card
+CUST-1386,2025-05-24,,0,Monthly,Enterprise,199,18,18-24,Male,North America,Enterprise,,0,9,Credit Card
+CUST-1387,2025-10-05,2026-02-02,1,Monthly,Enterprise,199,4,18-24,Female,Latin America,Mid-Market,Low product usage,3,2,Credit Card
+CUST-1388,2025-11-25,,0,Monthly,Pro,49,18,18-24,Female,North America,SMB,,0,8,Credit Card
+CUST-1389,2025-05-17,,0,Yearly,Pro,41.65,10,25-34,Male,North America,SMB,,2,8,Bank Transfer
+CUST-1390,2025-01-29,2025-04-29,1,Monthly,Pro,49,3,35-44,Female,North America,Individual,Price too high,6,3,Bank Transfer
+CUST-1391,2025-11-06,,0,Yearly,Basic,16.15,18,18-24,Female,North America,Mid-Market,,2,7,PayPal
+CUST-1392,2025-09-12,,0,Monthly,Pro,49,5,18-24,Female,Europe,Individual,,1,8,Credit Card
+CUST-1393,2025-10-13,2025-12-12,1,Monthly,Enterprise,199,2,35-44,Male,Europe,Enterprise,Missing key features,6,1,Bank Transfer
+CUST-1394,2025-11-14,,0,Yearly,Basic,16.15,19,18-24,Male,Europe,SMB,,1,8,Bank Transfer
+CUST-1395,2025-07-29,2025-08-28,1,Monthly,Basic,19,1,35-44,Male,Asia Pacific,SMB,Missing key features,6,2,Credit Card
+CUST-1396,2025-10-29,,0,Monthly,Enterprise,199,2,25-34,Female,North America,Mid-Market,,0,8,Credit Card
+CUST-1397,2025-10-28,,0,Monthly,Basic,19,15,18-24,Female,North America,Individual,,2,6,Bank Transfer
+CUST-1398,2025-04-01,2025-07-30,1,Monthly,Basic,19,4,18-24,Male,North America,Mid-Market,Missing key features,5,2,Credit Card
+CUST-1399,2025-12-04,,0,Monthly,Basic,19,8,45-54,Male,Europe,SMB,,2,9,Credit Card
+CUST-1400,2025-08-27,,0,Yearly,Pro,41.65,2,25-34,Male,Latin America,Mid-Market,,1,6,PayPal
+CUST-1401,2025-05-07,,0,Yearly,Basic,16.15,4,45-54,Male,Asia Pacific,Individual,,2,9,Bank Transfer
+CUST-1402,2025-01-15,,0,Yearly,Pro,41.65,18,25-34,Female,Asia Pacific,Individual,,0,6,Apple Pay
+CUST-1403,2025-03-03,,0,Monthly,Basic,19,13,25-34,Male,North America,SMB,,0,10,Bank Transfer
+CUST-1404,2025-03-11,2025-10-07,1,Yearly,Basic,16.15,7,35-44,Male,Latin America,Individual,Switched to competitor,5,3,Credit Card
+CUST-1405,2025-07-09,2025-12-06,1,Monthly,Basic,19,5,25-34,Female,North America,Individual,Technical / reliability issues,1,1,Credit Card
+CUST-1406,2025-01-02,,0,Yearly,Enterprise,169.15,13,45-54,Female,Europe,SMB,,1,10,Credit Card
+CUST-1407,2025-11-26,,0,Monthly,Pro,49,11,35-44,Female,Asia Pacific,Individual,,2,9,Credit Card
+CUST-1408,2025-05-21,,0,Yearly,Basic,16.15,11,35-44,Female,North America,Individual,,0,8,Credit Card
+CUST-1409,2025-12-01,2026-04-30,1,Monthly,Basic,19,5,45-54,Female,North America,Individual,Missing key features,4,6,Credit Card
+CUST-1410,2025-05-31,,0,Monthly,Enterprise,199,7,18-24,Male,Europe,Enterprise,,1,8,Bank Transfer
+CUST-1411,2025-09-02,,0,Yearly,Enterprise,169.15,18,18-24,Female,North America,Enterprise,,2,6,PayPal
+CUST-1412,2025-12-06,,0,Yearly,Basic,16.15,12,45-54,Female,Europe,Mid-Market,,0,8,Credit Card
+CUST-1413,2025-04-25,,0,Monthly,Pro,49,3,35-44,Female,Europe,Individual,,2,10,Credit Card
+CUST-1414,2025-09-17,,0,Yearly,Basic,16.15,3,45-54,Female,Europe,SMB,,0,6,Credit Card
+CUST-1415,2025-01-19,,0,Yearly,Basic,16.15,18,45-54,Female,Asia Pacific,Individual,,0,10,Credit Card
+CUST-1416,2025-01-04,,0,Yearly,Pro,41.65,7,25-34,Female,North America,Individual,,0,8,Credit Card
+CUST-1417,2025-09-30,,0,Yearly,Basic,16.15,3,25-34,Female,North America,Individual,,1,9,Credit Card
+CUST-1418,2025-03-24,,0,Yearly,Basic,16.15,16,25-34,Female,North America,SMB,,0,10,PayPal
+CUST-1419,2025-02-19,,0,Monthly,Basic,19,17,35-44,Male,Europe,Individual,,2,9,Credit Card
+CUST-1420,2025-01-22,2025-08-20,1,Monthly,Pro,49,7,35-44,Male,North America,SMB,Poor customer support,6,3,Credit Card
+CUST-1421,2025-06-04,2025-11-01,1,Monthly,Basic,19,5,25-34,Male,Europe,SMB,Low product usage,5,1,Apple Pay
+CUST-1422,2025-08-14,2025-11-12,1,Monthly,Basic,19,3,45-54,Male,Europe,Individual,Price too high,6,5,Bank Transfer
+CUST-1423,2025-06-17,,0,Yearly,Basic,16.15,7,35-44,Female,North America,Mid-Market,,2,8,Credit Card
+CUST-1424,2025-08-14,,0,Monthly,Pro,49,4,25-34,Male,North America,SMB,,2,10,Apple Pay
+CUST-1425,2025-10-10,,0,Monthly,Basic,19,6,35-44,Female,Europe,Individual,,2,6,PayPal
+CUST-1426,2025-04-08,,0,Yearly,Enterprise,169.15,14,45-54,Female,North America,SMB,,2,7,Apple Pay
+CUST-1427,2025-07-04,,0,Monthly,Basic,19,3,35-44,Non-Binary,North America,Individual,,2,6,Apple Pay
+CUST-1428,2025-04-27,,0,Monthly,Pro,49,13,35-44,Female,North America,Individual,,2,10,Credit Card
+CUST-1429,2025-07-13,,0,Yearly,Basic,16.15,16,35-44,Male,Latin America,Individual,,2,6,PayPal
+CUST-1430,2025-02-15,2025-08-14,1,Monthly,Basic,19,6,35-44,Female,Asia Pacific,SMB,Budget cuts,2,5,Credit Card
+CUST-1431,2025-03-20,,0,Yearly,Pro,41.65,7,45-54,Female,North America,Enterprise,,1,10,Credit Card
+CUST-1432,2025-09-11,,0,Monthly,Enterprise,199,9,25-34,Female,North America,SMB,,2,8,Credit Card
+CUST-1433,2025-01-24,2025-07-23,1,Monthly,Pro,49,6,18-24,Female,North America,Individual,Switched to competitor,1,1,Credit Card
+CUST-1434,2025-07-29,2025-12-26,1,Monthly,Pro,49,5,25-34,Male,Europe,Individual,Missing key features,2,6,PayPal
+CUST-1435,2025-10-12,,0,Monthly,Basic,19,13,35-44,Female,North America,Mid-Market,,0,8,Apple Pay
+CUST-1436,2025-07-27,,0,Monthly,Pro,49,13,35-44,Male,Asia Pacific,Individual,,1,8,Credit Card
+CUST-1437,2025-12-02,2026-05-01,1,Yearly,Pro,41.65,5,45-54,Female,Europe,SMB,Budget cuts,1,3,Credit Card
+CUST-1438,2025-07-05,,0,Yearly,Enterprise,169.15,13,18-24,Male,North America,Enterprise,,1,8,Bank Transfer
+CUST-1439,2025-07-02,,0,Monthly,Pro,49,15,25-34,Male,North America,Mid-Market,,1,10,Credit Card
+CUST-1440,2025-08-13,,0,Monthly,Basic,19,12,25-34,Female,North America,SMB,,1,7,Credit Card
+CUST-1441,2025-06-21,,0,Monthly,Pro,49,4,25-34,Male,North America,Individual,,1,6,Apple Pay
+CUST-1442,2025-01-25,,0,Yearly,Basic,16.15,5,25-34,Female,North America,Individual,,1,8,Bank Transfer
+CUST-1443,2025-10-20,,0,Yearly,Pro,41.65,12,18-24,Female,North America,Enterprise,,2,10,Credit Card
+CUST-1444,2025-10-10,,0,Yearly,Pro,41.65,20,25-34,Female,Europe,SMB,,2,9,Credit Card
+CUST-1445,2025-10-10,2025-11-09,1,Monthly,Basic,19,1,55+,Female,Latin America,Individual,Poor customer support,6,3,Apple Pay
+CUST-1446,2025-10-10,,0,Monthly,Basic,19,21,25-34,Female,Europe,SMB,,0,9,Credit Card
+CUST-1447,2025-11-19,,0,Yearly,Basic,16.15,21,35-44,Female,North America,Individual,,2,10,Apple Pay
+CUST-1448,2025-08-23,2026-03-21,1,Monthly,Basic,19,7,18-24,Male,Asia Pacific,Individual,Low product usage,1,4,Credit Card
+CUST-1449,2025-04-03,2025-09-30,1,Monthly,Basic,19,6,55+,Male,Asia Pacific,Individual,Price too high,2,1,Credit Card
+CUST-1450,2025-04-18,,0,Monthly,Basic,19,13,55+,Male,North America,Individual,,2,10,Credit Card
